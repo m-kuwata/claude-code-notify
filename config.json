@@ -1,0 +1,10 @@
+{
+  "logPath": "claude.log",
+  "rulesPath": "rules.json",
+
+  "sounds": {
+    "error":  "sounds/error.wav",
+    "notify": "sounds/notify.wav",
+    "warn":  "sounds/warn.wav"
+  }
+}

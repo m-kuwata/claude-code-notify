@@ -1,0 +1,46 @@
+[
+  {
+    "name": "Claude Error",
+    "match": "\\[ERROR\\]",
+    "level": "ERROR",
+    "sound": "error",
+    "toast": true,
+    "cooldown": 30
+  },
+
+  {
+    "name": "Task Completed",
+    "match": "\\[INFO\\] Task completed",
+    "level": "INFO",
+    "sound": "notify",
+    "toast": true,
+    "cooldown": 10
+  },
+
+  {
+    "name": "Claude Idle Warning",
+    "match": "Claude is idle",
+    "level": "WARN",
+    "sound": "warn",
+    "toast": true,
+    "cooldown": 10
+  },
+
+  {
+    "name": "Session Started",
+    "match": "Session: .* started",
+    "level": "INFO",
+    "sound": null,
+    "toast": true,
+    "cooldown": 300
+  },
+
+  {
+    "name": "Session Ended",
+    "match": "Session ended",
+    "level": "INFO",
+    "sound": null,
+    "toast": true,
+    "cooldown": 300
+  }
+]
